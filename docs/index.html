@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cric-O-Beat Cricket Academy | Turf Booking &amp; Elite Coaching in Bengaluru</title>
-  <meta name="description" content="Cric-O-Beat Cricket Academy in Yelahanka, Bengaluru. 9 turfs, natural wickets, floodlight play, 10+ coaches, and connected portals.">
+  <meta name="description" content="Cric-O-Beat Cricket Academy across 3 branches in Bengaluru. 9 turfs, natural wickets, floodlight play, 10+ coaches, and connected portals.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
         <div>
           <span class="eyebrow">
             <span class="eyebrow-dot"></span>
-            ESTD. 2022 · YELAHANKA, BENGALURU
+            ESTD. 2022 · 3 BRANCHES · BENGALURU
           </span>
           <h1 class="hero-title">
             WHERE <span class="gold-gradient-text">CHAMPIONS</span><br>ARE FORGED.
@@ -29,7 +29,7 @@
             "Beat the old mindset, your new chapter starts here - Cric-O-Beat"
           </p>
           <p class="hero-desc">
-            Natural turf wickets, floodlit night pitches, and structured cricket training led by state-level coaches—backed by modern turf booking and role-based academy portals.
+            Natural turf wickets, floodlit night pitches, and structured cricket training across 3 Bengaluru branches—backed by modern turf booking and role-based academy portals.
           </p>
 
           <div class="hero-actions">
@@ -52,11 +52,11 @@
           <h2>CRIC-O-BEAT</h2>
           <span class="estd">ESTD. 2022</span>
           <p style="color: var(--text-secondary); font-size: 0.93rem;">
-            9 Professional Turfs · Floodlit Facilities · Bowling Machine &amp; Speed Gun Training
+            9 Professional Turfs · 3 Branches · Floodlights, Bowling Machine &amp; Speed Gun Training
           </p>
           <div class="crest-panel-meta">
-            <span>Yelahanka New Town, Bengaluru 560064</span>
-            <a href="tel:+918660065429" class="text-gold" style="font-weight: 700;">+91 86600 65429</a>
+            <a href="about.html#branches" class="text-gold" style="font-weight: 700;">View All 3 Locations →</a>
+            <a href="tel:+918660065429" style="color: var(--text-secondary); font-weight: 600;">+91 86600 65429</a>
           </div>
         </aside>
       </div>
@@ -69,7 +69,7 @@
       </div>
     </section>
 
-    <!-- Core Pillars (Matching Concept 1 Prototype Layout) -->
+    <!-- Core Pillars -->
     <section class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -104,13 +104,27 @@
       </div>
     </section>
 
-    <!-- About & Facilities Teaser -->
-    <section class="section section-alt">
+    <!-- Player of the Month Spotlight -->
+    <section class="section section-alt" id="potm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Monthly Spotlight</span>
+          <h2>Player of the <span class="gold-gradient-text">Month</span></h2>
+          <p>Celebrating consistency, discipline, and standout match performances at Cric-O-Beat.</p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="reveal" id="home-potm-mount"></div>
+      </div>
+    </section>
+
+    <!-- Inside Cric-O-Beat Facilities Teaser -->
+    <section class="section">
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">Inside Cric-O-Beat</span>
           <h2>Built for <span class="gold-gradient-text">Serious Cricket</span></h2>
-          <p>Explore our full facilities lineup, coaching framework, ground location, and contact details on the About page.</p>
+          <p>Explore our full facilities lineup, coaching framework, and ground contact details on the About page.</p>
           <div class="gold-divider"></div>
         </div>
 
@@ -122,16 +136,30 @@
       </div>
     </section>
 
+    <!-- 3 Branches Showcase -->
+    <section class="section section-alt" id="branches">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Find Us Across Bengaluru</span>
+          <h2>Our <span class="gold-gradient-text">3 Branches</span></h2>
+          <p>Open any branch directly in Google Maps or visit the About page for full ground details.</p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="branches-grid reveal" id="home-branches-grid"></div>
+      </div>
+    </section>
+
     <!-- Closing CTA Banner -->
     <section class="section">
       <div class="container">
         <div class="cta-banner reveal">
           <span class="eyebrow">Start Your New Chapter</span>
           <h2>Ready to Step Onto the <span class="gold-gradient-text">Turf</span>?</h2>
-          <p>Reach out directly on WhatsApp or visit us in Yelahanka New Town, Bengaluru.</p>
+          <p>Reach out directly on WhatsApp or visit any of our 3 grounds in Bengaluru.</p>
           <div class="hero-actions">
-            <a href="about.html#location" class="btn btn-outline">View Ground Location</a>
-            <a href="https://wa.me/918660065429?text=Hi%20Cric-O-Beat!%20I'd%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="home-wa-cta">Chat on WhatsApp</a>
+            <a href="about.html#branches" class="btn btn-outline">View All 3 Locations</a>
+            <a href="https://wa.me/918660065429" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="home-wa-cta">Chat on WhatsApp</a>
           </div>
         </div>
       </div>
@@ -154,6 +182,7 @@
       document.getElementById("icon-portal").innerHTML = I.shield;
       document.getElementById("home-wa-cta").href = window.getWhatsAppUrl();
 
+      // Stats
       document.getElementById("home-stats").innerHTML = D.stats.map(
         (s) => `
           <div class="stat-card">
@@ -163,13 +192,55 @@
         `
       ).join("");
 
-      const previewFacilities = D.facilities.slice(0, 6);
-      document.getElementById("home-facilities-teaser").innerHTML = previewFacilities.map(
-        (f) => `
-          <div class="teaser-pill">
-            ${I[f.icon] || I.wicket}
-            <span>${f.title}</span>
+      // Player of the Month
+      const P = D.playerOfTheMonth;
+      document.getElementById("home-potm-mount").innerHTML = `
+        <article class="potm-card ${P.isPlaceholder ? "is-placeholder" : ""}">
+          <div class="potm-media">
+            <div class="potm-avatar">
+              ${P.image ? `<img src="${P.image}" alt="${P.name}">` : I.trophy}
+            </div>
+            ${P.image ? "" : '<span class="badge badge-pending">Photo Pending</span>'}
           </div>
+          <div class="potm-body">
+            <div class="potm-badges">
+              <span class="eyebrow"><span class="eyebrow-dot"></span>${P.monthLabel}</span>
+              ${P.isPlaceholder ? '<span class="badge badge-pending">Winner TBA</span>' : '<span class="badge badge-live">Verified Winner</span>'}
+            </div>
+            <h3>${P.name}</h3>
+            <div class="potm-meta">
+              <span class="meta-pill">${P.role}</span>
+              <span class="meta-pill">${P.ageGroup}</span>
+              <span class="meta-pill">${P.branch}</span>
+            </div>
+            <div class="potm-stats">
+              ${P.stats.map((st) => `<div class="potm-stat"><strong>${st.value}</strong><span>${st.label}</span></div>`).join("")}
+            </div>
+            <p class="potm-quote">"${P.coachNote}"</p>
+          </div>
+        </article>
+      `;
+
+      // Facilities preview
+      document.getElementById("home-facilities-teaser").innerHTML = D.facilities.slice(0, 6).map(
+        (f) => `<div class="teaser-pill">${I[f.icon] || I.wicket}<span>${f.title}</span></div>`
+      ).join("");
+
+      // 3 Branches preview
+      document.getElementById("home-branches-grid").innerHTML = D.branches.map(
+        (b, idx) => `
+          <article class="card branch-card ${b.isPlaceholder ? "is-placeholder" : ""}">
+            <div class="branch-top">
+              <span class="branch-index">${idx + 1}</span>
+              <span class="badge ${b.isPlaceholder ? "badge-pending" : "badge-live"}">${b.badge}</span>
+            </div>
+            <h3>${b.name}</h3>
+            <p class="branch-address">${b.address}</p>
+            <div class="branch-actions">
+              <a href="${b.mapLinkUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Open Map ↗</a>
+              <a href="about.html#branches" class="btn btn-outline btn-sm">Details</a>
+            </div>
+          </article>
         `
       ).join("");
     });

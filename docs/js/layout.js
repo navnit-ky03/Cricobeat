@@ -211,6 +211,9 @@
               <h4>Contact &amp; Ground</h4>
               <ul>
                 <li>${CONTACT.address || ""}</li>
+                <li>${CONTACT.address || ""}</li>
+                <li><a href="about.html#branches" style="color: var(--gold-300); font-weight: 600;">3 Branches — View All Maps →</a></li>
+
                 <li><a href="${CONTACT.phoneHref || "#"}">${CONTACT.phoneDisplay || ""}</a></li>
                 <li><a href="${CONTACT.instagramUrl || "#"}" target="_blank" rel="noopener noreferrer">${CONTACT.instagramHandle || ""}</a></li>
                 <li style="color: var(--gold-300); font-size: 0.84rem;">${CONTACT.hoursDisplay || ""}</li>
@@ -258,3 +261,4 @@
     initReveal();
   });
 })();
+               

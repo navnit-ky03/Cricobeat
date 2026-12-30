@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Us | Cric-O-Beat Cricket Academy</title>
-  <meta name="description" content="Learn about Cric-O-Beat Cricket Academy (ESTD. 2022) in Yelahanka, Bengaluru — 100+ students, 10+ coaches, 9 turfs, natural wickets, floodlights, bowling machine, physio & nutrition support.">
+  <meta name="description" content="Learn about Cric-O-Beat Cricket Academy (ESTD. 2022) across 3 Bengaluru branches — 100+ students, 10+ coaches, 9 turfs, natural wickets, floodlights, bowling machine, physio & nutrition support.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -26,14 +26,14 @@
         <div class="page-hero-content">
           <span class="eyebrow">
             <span class="eyebrow-dot"></span>
-            ESTD. <span id="about-year">2022</span> · <span id="about-city">YELAHANKA, BENGALURU</span>
+            ESTD. <span id="about-year">2022</span> · <span id="about-city">BENGALURU · 3 BRANCHES</span>
           </span>
           <h1 id="about-title">ABOUT <span class="gold-gradient-text">CRIC-O-BEAT</span></h1>
           <p class="page-hero-tagline" id="about-tagline"></p>
           <div class="hero-actions">
             <a href="booking.html" class="btn btn-gold">Book a Turf</a>
             <a href="enrollment.html" class="btn btn-outline">Enroll Now</a>
-            <a href="#location" class="btn btn-outline">Ground Location</a>
+            <a href="#branches" class="btn btn-outline">Our 3 Branches</a>
           </div>
         </div>
       </div>
@@ -58,6 +58,7 @@
           <div class="story-placeholder-box" id="story-paragraphs"></div>
           <div class="story-meta-row">
             <span class="meta-pill">ESTD. <strong>2022</strong></span>
+            <span class="meta-pill"><strong>3</strong> Branches</span>
             <span class="meta-pill"><strong>9</strong> Turfs / Pitches</span>
             <span class="meta-pill"><strong>5–8 Yrs</strong> Experience</span>
           </div>
@@ -119,9 +120,18 @@
       </div>
     </section>
 
-    <!-- Age Groups, Achievements & 4-Role Portal Highlight -->
-    <section class="section">
+    <!-- Player of the Month, Age Groups & Achievements -->
+    <section class="section" id="potm">
       <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Monthly Recognition</span>
+          <h2>Player of the <span class="gold-gradient-text">Month</span></h2>
+          <p>Highlighting standout performers across Cric-O-Beat's batches and branches every month.</p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="reveal" id="about-potm-mount" style="margin-bottom: 34px;"></div>
+
         <div class="two-col-grid reveal">
           <article class="card">
             <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
@@ -151,13 +161,27 @@
       </div>
     </section>
 
-    <!-- Location, Contact & Google Map -->
-    <section class="section section-alt" id="location">
+    <!-- Our 3 Branches -->
+    <section class="section section-alt" id="branches">
       <div class="container">
         <div class="section-header reveal">
-          <span class="eyebrow">Visit The Ground</span>
-          <h2>Location &amp; <span class="gold-gradient-text">Contact</span></h2>
-          <p>Reach out directly on phone, WhatsApp, or Instagram for turf slots and academy enrollment.</p>
+          <span class="eyebrow">3 Locations</span>
+          <h2>Our <span class="gold-gradient-text">Branches</span></h2>
+          <p>Train or book slots across all three Cric-O-Beat locations. Tap any branch to open directions in Google Maps.</p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="branches-grid reveal" id="about-branches-grid"></div>
+      </div>
+    </section>
+
+    <!-- Central Contact & Interactive Branch Map Switcher -->
+    <section class="section" id="location">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Visit &amp; Connect</span>
+          <h2>Contact &amp; <span class="gold-gradient-text">Ground Map</span></h2>
+          <p>Switch tabs below to inspect each branch location, or reach out directly on phone, WhatsApp, or Instagram.</p>
           <div class="gold-divider"></div>
         </div>
 
@@ -168,16 +192,10 @@
           </div>
 
           <div class="card map-card">
-            <iframe
-              class="map-frame"
-              id="map-embed"
-              title="Cric-O-Beat Cricket Academy Location Map"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
+            <div class="branch-map-tabs" id="branch-map-tabs" role="tablist" aria-label="Select branch map"></div>
+            <div id="map-panel-body" style="display:flex; flex-direction:column; flex:1;"></div>
             <div class="map-footer">
-              <span>Yelahanka New Town, Bengaluru 560064</span>
+              <span id="map-footer-label">Main Branch — Yelahanka New Town</span>
               <a id="map-external" href="#" target="_blank" rel="noopener noreferrer" class="text-gold" style="font-weight:700;">Open in Google Maps ↗</a>
             </div>
           </div>
@@ -186,7 +204,7 @@
     </section>
 
     <!-- Closing CTA Banner -->
-    <section class="section">
+    <section class="section section-alt">
       <div class="container">
         <div class="cta-banner reveal">
           <span class="eyebrow">Beat The Old Mindset</span>
@@ -236,9 +254,7 @@
 
       // Story
       document.getElementById("story-heading").textContent = D.story.heading;
-      if (!D.story.isPlaceholder) {
-        document.getElementById("story-badge").style.display = "none";
-      }
+      if (!D.story.isPlaceholder) document.getElementById("story-badge").style.display = "none";
       document.getElementById("story-paragraphs").innerHTML = D.story.paragraphs
         .map((p, idx) => `<p style="${idx > 0 ? "margin-top:10px;" : ""}">${p}</p>`)
         .join("");
@@ -256,7 +272,7 @@
         `
       ).join("");
 
-      // Coaches placeholder cards
+      // Coaches placeholders
       document.getElementById("coaches-grid").innerHTML = D.coaches.map(
         (c) => `
           <article class="card coach-card">
@@ -271,7 +287,7 @@
         `
       ).join("");
 
-      // Gallery placeholder cards
+      // Gallery placeholders
       document.getElementById("gallery-grid").innerHTML = D.gallery.map(
         (g) => `
           <figure class="gallery-card">
@@ -290,23 +306,74 @@
         `
       ).join("");
 
+      // Player of the Month
+      const P = D.playerOfTheMonth;
+      document.getElementById("about-potm-mount").innerHTML = `
+        <article class="potm-card ${P.isPlaceholder ? "is-placeholder" : ""}">
+          <div class="potm-media">
+            <div class="potm-avatar">
+              ${P.image ? `<img src="${P.image}" alt="${P.name}">` : I.trophy}
+            </div>
+            ${P.image ? "" : '<span class="badge badge-pending">Photo Pending</span>'}
+          </div>
+          <div class="potm-body">
+            <div class="potm-badges">
+              <span class="eyebrow"><span class="eyebrow-dot"></span>${P.monthLabel}</span>
+              ${P.isPlaceholder ? '<span class="badge badge-pending">Winner TBA</span>' : '<span class="badge badge-live">Verified Winner</span>'}
+            </div>
+            <h3>${P.name}</h3>
+            <div class="potm-meta">
+              <span class="meta-pill">${P.role}</span>
+              <span class="meta-pill">${P.ageGroup}</span>
+              <span class="meta-pill">${P.branch}</span>
+            </div>
+            <div class="potm-stats">
+              ${P.stats.map((st) => `<div class="potm-stat"><strong>${st.value}</strong><span>${st.label}</span></div>`).join("")}
+            </div>
+            <p class="potm-quote">"${P.coachNote}"</p>
+          </div>
+        </article>
+      `;
+
       // Age groups & achievements
       document.getElementById("age-note").textContent = D.ageGroups.note;
       document.getElementById("age-chips").innerHTML = D.ageGroups.chips
         .map((chip) => `<span class="chip">${chip}</span>`)
         .join("");
       if (!D.ageGroups.isPlaceholder) document.getElementById("age-badge").style.display = "none";
-
       document.getElementById("ach-note").textContent = D.achievements.note;
       if (!D.achievements.isPlaceholder) document.getElementById("ach-badge").style.display = "none";
 
-      // Contact & Map
+      // 3 Branches Cards
+      document.getElementById("about-branches-grid").innerHTML = D.branches.map(
+        (b, idx) => `
+          <article class="card branch-card ${b.isPlaceholder ? "is-placeholder" : ""}">
+            <div class="branch-top">
+              <span class="branch-index">${idx + 1}</span>
+              <span class="badge ${b.isPlaceholder ? "badge-pending" : "badge-live"}">${b.badge}</span>
+            </div>
+            <h3>${b.name}</h3>
+            <p class="branch-address">${b.address}</p>
+            <div class="branch-meta">
+              <span>${I.phone}<a href="${b.phoneHref}">${b.phoneDisplay}</a></span>
+              <span>${I.clock}${b.hoursDisplay}</span>
+              <span>${I.wicket}${b.turfsLabel}</span>
+            </div>
+            <div class="branch-actions">
+              <a href="${b.mapLinkUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Open Map ↗</a>
+              <button type="button" class="btn btn-outline btn-sm" data-focus-branch="${b.id}">View Below</button>
+            </div>
+          </article>
+        `
+      ).join("");
+
+      // Contact List
       const C = D.contact;
       document.getElementById("contact-list").innerHTML = `
         <div class="contact-row">
           <div class="contact-icon">${I.pin}</div>
           <div>
-            <small>Address</small>
+            <small>Main Branch Address</small>
             <span>${C.address}</span>
           </div>
         </div>
@@ -346,8 +413,63 @@
         <a href="${C.instagramUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${I.instagram} Instagram</a>
       `;
 
-      document.getElementById("map-embed").src = C.mapEmbedUrl;
-      document.getElementById("map-external").href = C.mapLinkUrl;
+      // Interactive Branch Map Switcher
+      const tabsEl = document.getElementById("branch-map-tabs");
+      const panelEl = document.getElementById("map-panel-body");
+      const footerLabelEl = document.getElementById("map-footer-label");
+      const externalEl = document.getElementById("map-external");
+
+      function selectBranch(branchId) {
+        const b = D.branches.find((item) => item.id === branchId) || D.branches[0];
+        tabsEl.querySelectorAll(".branch-tab").forEach((btn) => {
+          const isActive = btn.dataset.branchId === b.id;
+          btn.classList.toggle("active", isActive);
+          btn.setAttribute("aria-selected", String(isActive));
+        });
+
+        footerLabelEl.textContent = b.name;
+        externalEl.href = b.mapLinkUrl;
+
+        if (b.mapEmbedUrl) {
+          panelEl.innerHTML = `
+            <iframe
+              class="map-frame"
+              src="${b.mapEmbedUrl}"
+              title="${b.name} Location Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          `;
+        } else {
+          panelEl.innerHTML = `
+            <div class="map-placeholder">
+              ${I.pin}
+              <h3 style="font-family:var(--font-display); color:var(--gold-300); margin:0;">${b.name}</h3>
+              <p>Live map preview will activate once the full street address is added to <code style="color:var(--gold-300);">js/data.js</code>. You can open the exact pin directly in Google Maps right now.</p>
+              <a href="${b.mapLinkUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">Open Pin in Google Maps ↗</a>
+            </div>
+          `;
+        }
+      }
+
+      tabsEl.innerHTML = D.branches.map(
+        (b, idx) => `<button type="button" class="branch-tab" role="tab" data-branch-id="${b.id}" aria-selected="${idx === 0}">${b.shortLabel}</button>`
+      ).join("");
+
+      tabsEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".branch-tab");
+        if (btn) selectBranch(btn.dataset.branchId);
+      });
+
+      document.getElementById("about-branches-grid").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-focus-branch]");
+        if (!btn) return;
+        selectBranch(btn.dataset.focusBranch);
+        document.getElementById("location").scrollIntoView({ behavior: "smooth" });
+      });
+
+      selectBranch(D.branches[0].id);
     });
   </script>
 </body>
